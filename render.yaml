@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: cybermind-free
-    runtime: docker
-    healthCheckPath: /healthz
-    envVars:
-      - key: BOT_TOKEN
-        sync: false
