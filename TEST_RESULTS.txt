@@ -1,0 +1,33 @@
+test_docker (tests.AuditTests.test_docker) ... ok
+test_fingerprint (tests.AuditTests.test_fingerprint) ... ok
+test_headers (tests.AuditTests.test_headers) ... ok
+test_json (tests.AuditTests.test_json) ... ok
+test_logs (tests.AuditTests.test_logs) ... ok
+test_python_ast (tests.AuditTests.test_python_ast) ... ok
+test_ssh (tests.AuditTests.test_ssh) ... ok
+test_validation_limits (tests.AuditTests.test_validation_limits) ... ok
+test_ai_consent_before_request (tests.EliteTests.test_ai_consent_before_request) ... ok
+test_dispatcher_invitation_and_admin_denial (tests.EliteTests.test_dispatcher_invitation_and_admin_denial) ... ok
+test_expiry_and_invalid_codes (tests.EliteTests.test_expiry_and_invalid_codes) ... ok
+test_global_and_guest_quotas (tests.EliteTests.test_global_and_guest_quotas) ... ok
+test_groq_payload_and_limits (tests.EliteTests.test_groq_payload_and_limits) ... ok
+test_invites_are_single_use_hash_only (tests.EliteTests.test_invites_are_single_use_hash_only) ... ok
+test_local_guest_cannot_call_ai (tests.EliteTests.test_local_guest_cannot_call_ai) ... ok
+test_middleware_isolates_concurrent_sessions (tests.EliteTests.test_middleware_isolates_concurrent_sessions) ... ok
+test_admin_menu_locales (tests.Tests.test_admin_menu_locales) ... ok
+test_api_payload (tests.Tests.test_api_payload) ... ok
+test_file_mode_change_discarded (tests.Tests.test_file_mode_change_discarded) ... ok
+test_missing_api_key_and_env_token (tests.Tests.test_missing_api_key_and_env_token) ... ok
+test_no_capture_endpoint (tests.Tests.test_no_capture_endpoint) ... ok
+test_offline_denial (tests.Tests.test_offline_denial) ... ok
+test_offline_file_not_sent_to_ai (tests.Tests.test_offline_file_not_sent_to_ai) ... ok
+test_offline_without_api_and_no_provider_call (tests.Tests.test_offline_without_api_and_no_provider_call) ... ok
+test_owner_id_only (tests.Tests.test_owner_id_only) ... ok
+test_quota_stops_without_fallback (tests.Tests.test_quota_stops_without_fallback) ... ok
+test_secret_redaction_and_chunks (tests.Tests.test_secret_redaction_and_chunks) ... ok
+test_tool_labels_and_guides (tests.Tests.test_tool_labels_and_guides) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.082s
+
+OK
